@@ -23,7 +23,7 @@ int main(int argc, char **argv)
     t->setSingleShot(true);
     QObject::connect(model, SIGNAL(modelInitialized(bool)), t, SLOT(start()));
     QObject::connect(model, SIGNAL(rowsInserted(QModelIndex, int, int)), t, SLOT(start()));
-    QObject::connect(t, &QTimer::timeout, [dialog, model]() {
+    QObject::connect(t, &QTimer::timeout, dialog, [dialog, model]() {
         dialog->setPersonsModel(model);
         dialog->show();
     });

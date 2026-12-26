@@ -11,10 +11,10 @@
 #include <QQmlEngine>
 #include <QQmlExtensionPlugin>
 
+#include "personactionsmodel_p.h"
 #include "personsmodel.h"
 #include <KPeople/PersonPluginManager>
 #include <actions.h>
-#include <personactionsmodel_p.h>
 #include <personssortfilterproxymodel.h>
 
 class DeclarativePersonPluginManager : public QObject
